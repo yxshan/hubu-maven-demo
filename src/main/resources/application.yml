@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: demo
+
+custom:
+  log:
+    prefix: "[湖北大学教学系统]"
+    enabled: true
